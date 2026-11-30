@@ -34,7 +34,7 @@
 
 ## 網站狀態
 
-課程手冊網頁尚未上傳至此儲存庫，GitHub Pages 尚未啟用。完成上傳與部署後，將在此提供課程網站連結。
+課程網站：[開啟 LEARS-Course](https://l49527.github.io/LEARS-Course/)。網站首頁使用根目錄的 `index.html`；更新課程內容時請更新該檔案。
 
 ## 相關專案
 
