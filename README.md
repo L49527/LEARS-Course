@@ -12,7 +12,7 @@
 | 第 2 天 | Gemini Notebook：讓 AI 只根據你的上課資料回答 | 附出處的重點表、學習卡或測驗，並完成 OpenCode 連線測試 |
 | 第 3 天 | LEARS × OpenCode：產生並核對 AI 詳解 | 核對原文後的 AI 詳解與一輪 FSRS 間隔複習 |
 | 第 4 天 | OpenCode × PPT Master｜從論文到學術簡報 | 依 BMJ 論文做出 5 頁可編輯的 PPTX 學術簡報並核對數據 |
-| 第 5 天 | Vibe Coding｜把課本角度變成 3D 空間感（X-ray × 頭骨 × Bucky） | 自行找免費 `.glb` 頭骨與公開教學 X 光片，用 Three.js 做出含標準擺位對照與防 CORS 的 3D 互動教具 |
+| 第 5 天 | Vibe Coding 把課本角度變成 3D 空間感 | 自行找免費 `.glb` 頭骨與公開教學 X 光片，用 Three.js 做出含標準擺位對照與防 CORS 的 3D 互動教具 |
 | 進階加課 | Antigravity 高效實戰：開工設定與避坑 × 6 大場景 × 旅遊網頁 PK | 完成 Plus／Turbo 兩大避坑設定、5 大斜槓指令演練與京都旅遊網頁 PK（含 5 張情境漫畫、13 張圖卡標註與 3 支導讀影片） |
 
 ## 使用工具
@@ -45,7 +45,7 @@
 ## 更新紀錄（Changelog）
 
 ### v11.5（2026-12-25）
-- 第 5 天改版為「**Vibe Coding｜把課本角度變成 3D 空間感（X-ray × 頭骨 × Bucky）**」，引導學生自行上網找免費 `.glb` 頭骨與公開教學 X 光片（Radiopaedia／Wikimedia），用 Grill Me 決定互動玩法、內建防 CORS 與朝向校正提示詞，並對照國際標準角度（`Towne's`、`Caldwell's`、`Waters'`）抓錯驗收。
+- 第 5 天改版為「**Vibe Coding 把課本角度變成 3D 空間感**」，引導學生自行上網找免費 `.glb` 頭骨與公開教學 X 光片（Radiopaedia／Wikimedia），用 Grill Me 決定互動玩法、內建防 CORS 與朝向校正提示詞，並對照國際標準角度（`Towne's`、`Caldwell's`、`Waters'`）抓錯驗收。
 - 新增 2 張與原漫畫風格統一的 WebP Base64 內嵌配圖：**從 2D 背口訣，升級 3D 空間體感！**（三格漫畫）與 **一圖看懂三主角：X-ray 球管 × 頭骨 × Bucky**（含角度對照卡）。
 
 ### v11.4（2026-12-25）
