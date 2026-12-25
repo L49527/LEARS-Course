@@ -1,6 +1,6 @@
 # LEARS-Course
 
-五天 AI 實作課程，以醫事放射師國考複習為情境，從找出學習弱點開始，練習使用 AI 整理資料、查證詳解、製作網頁與簡報。
+五天 AI 實作課程＋Antigravity 進階加課，以醫事放射師國考複習為情境，從找出學習弱點開始，練習使用 AI 整理資料、查證詳解、製作網頁與簡報。
 
 課程採講師示範、學生同步操作的方式。AI 產出的內容先視為草稿，需回到考選部官方答案與學習資料核對後再使用。
 
@@ -13,12 +13,14 @@
 | 第 3 天 | LEARS 串接 OpenCode，產生並查證 AI 詳解 | 至少 3 題核對過的詳解與一輪 FSRS 複習 |
 | 第 4 天 | 使用 OpenCode 製作錯題筆記網頁 | 一頁弱點主題的 HTML 筆記網頁 |
 | 第 5 天 | 使用 PPT Master 製作考點簡報 | 5 頁可編輯的 PPTX 簡報 |
+| 進階加課 | Antigravity 高效實戰：開工設定與避坑 × 6 大場景 × 旅遊網頁 PK | 完成 Plus／Turbo 兩大避坑設定、5 大斜槓指令演練與京都旅遊網頁 PK（含 5 張情境漫畫、13 張圖卡標註與 3 支導讀影片） |
 
 ## 使用工具
 
 - **LEARS**：模擬測驗、錯題整理與間隔複習。[下載 LEARS](https://github.com/L49527/LEARS-Releases/releases/latest)
 - **Gemini Notebook（NotebookLM）**：根據上傳的學習資料整理重點、學習卡與測驗。[開啟 NotebookLM](https://notebooklm.google.com/)
 - **OpenCode Desktop**：協助產生詳解、建立與修改檔案。[下載 OpenCode](https://opencode.ai/download)
+- **Google Antigravity**：進階加課主工具，涵蓋 Default 審批護欄、`/grill-me`、`/plan`、`/swarm`、`/compact`、`/schedule`、手機遠控、對話分支 Fork 與個人 Gemini API Key。
 - **Grill Me**：透過提問釐清網頁需求。
 - **PPT Master**：協助建立可編輯的簡報。[PPT Master 專案](https://github.com/hugohe3/ppt-master)
 
@@ -34,7 +36,24 @@
 
 ## 網站狀態
 
-課程網站：[開啟 LEARS-Course](https://l49527.github.io/LEARS-Course/)。網站首頁使用根目錄的 `index.html`；更新課程內容時請更新該檔案。
+- 課程網站：[開啟 LEARS-Course](https://l49527.github.io/LEARS-Course/)
+- 目前版本：`v11.4`（更新日期：`2026-12-25`）
+- 單檔自包含設計：根目錄 `index.html` 內嵌所有圖解與漫畫（WebP Base64），支援離線閱讀、逐頁／捲動雙模式、桌機固定章節側欄（Option C）與行動版折疊目錄。
+- 全站配色統一採用 Ocean Teal 主色系（`#00475A` / `#DEF4FF`）。
+
+## 更新紀錄（Changelog）
+
+### v11.4（2026-12-25）
+- 全站統一對齊 Stitch `DESIGN.md` Ocean Teal 主色系（`#00475A`、`#DEF4FF`、`#003544`）。
+- 第 1～5 天課程頁（`w1`～`w5`）同步升級為 Option C 章節側欄版型（桌機固定目錄、行動版折疊目錄與快速切換課程），並擴充 `IntersectionObserver` Scroll Spy 支援 `bonus` 與 `w1`～`w5`。
+
+### v11.3（2026-12-25）
+- 進階加課頁導入 Stitch Option C（Docs + Sticky Sidebar）版型，新增兩大避坑高亮卡（Plus × Turbo）、5 大斜槓指令標籤列與左右分割影片播放器。
+
+### v11.2（2026-12-25）
+- 進階加課整併〈Google Antigravity 零基礎保姆級教程：避開 Plus 與 Turbo 兩大坑〉（`D-7EKmATKDk`），影片切換區升級為 3 支原地切換。
+- 補齊 `Default` 請求審批、避開低性價比 `Plus` 方案、無改包繁中 Rules、`/grill-me`、免費 `/swarm`、`/compact` 與 2 題新 FAQ。
+- 新增 3 張 WebP Base64 內嵌配圖：風格統一的 **漫畫 0**（避開 Plus 與 Turbo 兩大冤枉坑）、**圖 3-B**（開工雙防呆對照圖）與 **5 大斜槓指令速查卡**。
 
 ## 相關專案
 
